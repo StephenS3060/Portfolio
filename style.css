@@ -23,6 +23,14 @@ text-align:  center;
     background-color: seashell;
     margin: 0 auto;
 }
+
+.context-box{
+    width: 100%;
+    min-height: 30px;
+    top: auto;
+    background-color: black;
+}
+
 .Samuel {
     text-align: left;
 }
